@@ -4,9 +4,13 @@
   <img src="./store-assets/source/logo/ncurator-logo.svg" alt="馆长浏览器插件" width="108" />
 </p>
 
+![一键复制收藏夹网址](./store-assets/chrome/marquee-1400x560.png)
+
 **简体中文** · [English](./README.en.md)
 
-馆长浏览器插件独立维护于本仓库。桌面端 AI 助手的源码与下载见 [Yoan98/Ncurator](https://github.com/Yoan98/Ncurator)。
+一键复制收藏夹里的全部网址。粘贴到笔记、表格或文档时，每行一个，顺序不变。
+
+[馆长桌面端](https://github.com/Yoan98/Ncurator) 是处理办公、剪辑、编程和电脑日常任务的 AI 助手。需要进一步整理时，把选中的链接粘贴到桌面端即可。
 
 ## 功能
 

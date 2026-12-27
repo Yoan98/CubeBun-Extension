@@ -1,6 +1,6 @@
 {
-  "extensionName": { "message": "Ncurator: AI Assistant" },
-  "extensionDescription": { "message": "Ncurator is your AI work partner. View bookmarks and copy every URL in one click." },
+  "extensionName": { "message": "NCurator: AI Assistant" },
+  "extensionDescription": { "message": "Copy all bookmark URLs in one click, in order and one per line. Bookmarks are processed locally in your browser." },
   "browserCompanion": { "message": "Browser tool" },
   "bookmarkTitle": { "message": "Your bookmarks" },
   "urlUnit": { "message": "URLs" },
@@ -13,7 +13,7 @@
   "emptyTitle": { "message": "No bookmark URLs yet" },
   "emptyDescription": { "message": "Bookmarks you add will appear here." },
   "privacyNote": { "message": "Read locally. Never modified, saved, or uploaded." },
-  "desktopTitle": { "message": "Do more with Ncurator Desktop" },
-  "desktopDescription": { "message": "Research, use your knowledge base, and create documents" },
-  "learnDesktop": { "message": "Explore desktop" }
+  "desktopTitle": { "message": "NCurator Desktop" },
+  "desktopDescription": { "message": "Office work, video editing, and coding" },
+  "learnDesktop": { "message": "Learn more" }
 }

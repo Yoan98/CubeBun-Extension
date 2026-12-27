@@ -3,34 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>馆长: AI助手 - UI Preview</title>
+    <title>馆长 AI 助手 - UI Preview</title>
   </head>
   <body>
     <div id="root"></div>
-    <script>
-      const messages = {
-        extensionName: "馆长: AI助手",
-        browserCompanion: "浏览器配套工具",
-        bookmarkTitle: "你的收藏夹",
-        urlUnit: "个网址",
-        copyAll: "复制全部网址",
-        copiedCount: "已复制 $1 个",
-        copyFailed: "复制失败",
-        loading: "正在读取收藏夹",
-        loadFailed: "无法读取收藏夹",
-        retry: "重新读取",
-        emptyTitle: "还没有收藏网址",
-        emptyDescription: "添加收藏夹后，它们会显示在这里。",
-        privacyNote: "仅在本地读取，不修改、不保存、不上传。",
-        desktopTitle: "更多能力，尽在馆长桌面端",
-        desktopDescription: "查资料、用知识库、写文档",
-        learnDesktop: "了解桌面版",
-      };
-
+    <script type="module">
+      const params = new URLSearchParams(location.search);
+      const english = params.get("lang") === "en";
+      const locale = english ? "en" : "zh_CN";
+      const messages = await fetch(`/_locales/${locale}/messages.json`).then((r) => r.json());
+      document.documentElement.lang = english ? "en" : "zh-CN";
+      const label = (zh, en) => english ? en : zh;
       globalThis.chrome = {
         i18n: {
+          getUILanguage: () => document.documentElement.lang,
           getMessage(key, substitutions) {
-            const value = messages[key] || key;
+            const value = messages[key]?.message || key;
             const replacement = Array.isArray(substitutions)
               ? substitutions[0]
               : substitutions;
@@ -40,32 +28,32 @@
         runtime: { lastError: undefined },
         bookmarks: {
           getTree(callback) {
-            callback([
+            const tree = [
               {
                 id: "0",
                 title: "",
                 children: [
                   {
                     id: "1",
-                    title: "收藏夹栏",
+                    title: label("收藏夹栏", "Bookmarks bar"),
                     children: [
                       {
                         id: "2",
-                        title: "馆长官网",
-                        url: "https://www.guanzhangai.cn/zh",
+                        title: label("馆长官网", "NCurator"),
+                        url: label("https://www.guanzhangai.cn/zh", "https://www.ncurator.com/en"),
                       },
                       {
                         id: "3",
-                        title: "工作资料",
+                        title: label("工作资料", "Work"),
                         children: [
                           {
                             id: "4",
-                            title: "项目协作",
+                            title: label("项目协作", "Project collaboration"),
                             url: "https://github.com",
                           },
                           {
                             id: "5",
-                            title: "设计文件",
+                            title: label("设计文件", "Design files"),
                             url: "https://www.figma.com",
                           },
                         ],
@@ -74,27 +62,39 @@
                   },
                   {
                     id: "6",
-                    title: "其他收藏夹",
+                    title: label("其他收藏夹", "Other bookmarks"),
                     children: [
                       {
                         id: "7",
-                        title: "开发者文档",
+                        title: label("开发者文档", "Developer documentation"),
                         url: "https://developer.chrome.com/docs/extensions",
-                      },
-                      {
-                        id: "8",
-                        title: "Microsoft Edge 扩展",
-                        url: "https://learn.microsoft.com/microsoft-edge/extensions-chromium",
                       },
                     ],
                   },
                 ],
               },
-            ]);
+            ];
+            if (params.has("nested")) {
+              const work = tree[0].children[0].children[1];
+              work.children = [{ id: "9", title: label("春季项目", "Spring project"), children: work.children }];
+            }
+            callback(tree);
           },
         },
       };
+
+      // Keep the store's copied-state example isolated from the system clipboard.
+      if (params.has("copied")) {
+        Object.defineProperty(navigator, "clipboard", {value: {writeText: async () => {}}});
+        const observer = new MutationObserver(() => {
+          const copy = document.querySelector(".copy-button:enabled");
+          if (!copy) return;
+          observer.disconnect();
+          copy.click();
+        });
+        observer.observe(document.body, {childList:true, subtree:true, attributes:true});
+      }
+      await import("/entrypoints/popup/main.tsx");
     </script>
-    <script type="module" src="/entrypoints/popup/main.tsx"></script>
   </body>
 </html>

@@ -6,7 +6,6 @@ import {
   Folder,
   Link2,
   LoaderCircle,
-  MonitorDown,
   RefreshCw,
 } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
@@ -17,7 +16,9 @@ import { t } from "../../lib/i18n";
 type LoadState = "loading" | "ready" | "error";
 type CopyState = "idle" | "copied" | "error";
 
-const WEBSITE_URL = "https://www.ncurator.com/zh";
+const WEBSITE_URL = chrome.i18n.getUILanguage().startsWith("zh")
+  ? "https://www.guanzhangai.cn/zh"
+  : "https://www.ncurator.com/en";
 
 function BookmarkList({ entries }: { entries: BookmarkEntry[] }) {
   if (entries.length === 0) {
@@ -39,7 +40,7 @@ function BookmarkList({ entries }: { entries: BookmarkEntry[] }) {
       {entries.map((entry) => (
         <li key={entry.id} className="bookmark-row px-5 py-3">
           <div className="flex min-w-0 items-start gap-3">
-            <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-[7px] bg-[#F1EEE8] text-[#727865]">
+            <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-[7px] bg-[#EAF0FF] text-[#4163BB]">
               <Link2 className="h-3.5 w-3.5" strokeWidth={2} />
             </span>
             <div className="min-w-0 flex-1">
@@ -51,7 +52,7 @@ function BookmarkList({ entries }: { entries: BookmarkEntry[] }) {
               <p className="truncate text-[13px] font-semibold leading-5 text-[#2F2C28]">
                 {entry.title}
               </p>
-              <p className="truncate text-[11px] leading-4 text-[#727865]">
+              <p className="truncate text-[11px] leading-4 text-[#4163BB]">
                 {entry.url}
               </p>
             </div>
@@ -135,7 +136,7 @@ export default function App() {
             type="button"
             onClick={handleCopy}
             disabled={loadState !== "ready" || entries.length === 0}
-            className="copy-button inline-flex h-10 min-w-[146px] items-center justify-center gap-2 rounded-[8px] bg-[#1F1F1F] px-4 text-xs font-semibold text-white shadow-sm outline-none transition focus-visible:ring-4 focus-visible:ring-[#D8D6D1] disabled:cursor-not-allowed disabled:bg-[#C6C2BB]"
+            className="copy-button inline-flex h-10 min-w-[146px] items-center justify-center gap-2 rounded-[8px] bg-[#2345D0] px-4 text-xs font-semibold text-white shadow-sm outline-none transition focus-visible:ring-4 focus-visible:ring-[#CED9FF] disabled:cursor-not-allowed disabled:bg-[#C6C2BB]"
           >
             {copyState === "copied" ? (
               <Check className="h-4 w-4" />
@@ -173,16 +174,14 @@ export default function App() {
 
       <aside className="shrink-0 border-t border-[#E8E5DF] bg-[#F7F5F0] px-5 py-2.5">
         <p className="flex items-center gap-2 text-[11px] leading-4 text-[#6F6A62]">
-          <Check className="h-3.5 w-3.5 shrink-0 text-[#2F7C4E]" />
+          <Check className="h-3.5 w-3.5 shrink-0 text-[#365AEA]" />
           {t("privacyNote")}
         </p>
       </aside>
 
-      <footer className="shrink-0 bg-[#191C17] px-5 py-4 text-white">
+      <footer className="shrink-0 bg-[#1C294A] px-5 py-4 text-white">
         <div className="flex items-center gap-3">
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[8px] bg-white/10 text-[#F2E7D0]">
-            <MonitorDown className="h-5 w-5" />
-          </span>
+          <img src="/icons/partner.png" className="h-10 w-10 shrink-0" alt="" />
           <div className="min-w-0 flex-1">
             <p className="text-xs font-semibold">{t("desktopTitle")}</p>
             <p className="mt-0.5 truncate text-[11px] text-white/60">

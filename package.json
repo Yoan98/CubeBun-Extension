@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "wxt",
     "dev:edge": "wxt -b edge",
+    "assets:stores": "node scripts/render-store-assets.mjs",
     "preview:ui": "vite --config store-assets/source/vite.config.ts --host 127.0.0.1 --port 4173",
     "build": "wxt build",
     "build:edge": "wxt build -b edge",
@@ -37,6 +38,7 @@
     "@types/react-dom": "^18.3.5",
     "@vitejs/plugin-react": "^4.3.4",
     "@wxt-dev/module-react": "^1.2.2",
+    "playwright": "1.58.2",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.7.2",
     "vite": "^6.0.7",

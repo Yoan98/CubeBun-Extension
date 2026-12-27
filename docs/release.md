@@ -2,43 +2,32 @@
 
 本页包含商店文案、宣传资源说明和自动发布方法。发布凭据只保存在本机 `.env`，禁止提交到 Git 或发送到公开渠道。
 
-## 当前版本
+## 版本与提审
 
-- 插件版本：`1.0.0`
-- Chrome：已提交审核
-- Microsoft Edge：已提交审核
-
-审核通过后，确认两个商店的线上版本均为 `1.0.0`。如果审核被拒绝，根据商店给出的具体原因修改后重新提交。
+安装包版本以 `package.json` 为准。Chrome 和 Edge 分别在各自的开发者后台维护商店详情。安装包、商店详情草稿和线上版本独立核对。保存草稿后，确认无误再提交审核。
 
 ## 商店文案（简体中文）
 
 ### 名称
 
-馆长: AI助手
+馆长 AI 助手
 
 ### 简短说明
 
-馆长是你的 AI 工作伙伴，帮你查资料、使用知识库和写文档。浏览器插件支持查看收藏夹并一键复制全部网址。
+查看多层收藏夹，一键按原顺序复制全部网址，每行一个。收藏夹数据仅在浏览器本地处理。
 
 ### 详细说明
 
-馆长是你的 AI 工作伙伴。你安排任务，让馆长帮你查资料、使用本地知识库、整理信息和编写文档。
+想把收藏夹里的链接整理成一份清单？打开馆长，点「复制全部网址」，再粘贴到笔记、表格或文档里。每行一个网址，顺序和收藏夹里一样。
 
-馆长的完整能力已经升级至 macOS 和 Windows 桌面端。在浏览器中，馆长提供一个简单、专注的收藏夹工具：查看浏览器收藏夹，并将全部网址一次复制到剪贴板。复制结果每行一个网址，方便保存、整理，或交给馆长继续处理。
+复制前，你可以在插件里查看网址总数、网页标题、所在文件夹和完整链接。多层文件夹中的网址也会一起复制。
 
-浏览器插件功能：
+插件只读取收藏夹，不会新建、修改或删除书签。收藏夹数据在浏览器本地处理，不会自动上传或同步给桌面端。使用插件无需登录。
 
-- 查看收藏夹标题、文件夹路径和网址
-- 一键复制全部收藏网址
-- 保持浏览器中的原始排列顺序
-- 支持多层收藏夹目录
-- 所有收藏夹数据只在浏览器本地处理
+馆长桌面端是处理电脑日常任务的 AI 助手，可以帮你编辑 Word、PPT 和 Excel，剪辑视频、编写代码。需要继续整理链接时，把想处理的网址粘贴到桌面端即可。
 
-隐私说明：
-
-插件只读取收藏夹，不会创建、修改或删除任何收藏内容。收藏夹标题、目录和网址不会发送到馆长或任何第三方服务器。插件不包含广告、分析和跟踪代码。
-
-访问官网，下载馆长桌面端，体验完整的 AI 工作伙伴能力。
+桌面端支持 Windows 和 macOS（Apple 芯片）。
+https://www.guanzhangai.cn/zh
 
 ### 审核资料
 
@@ -63,31 +52,24 @@
 
 ### Name
 
-Ncurator: AI Assistant
+NCurator: AI Assistant
 
 ### Short description
 
-Ncurator is your AI work partner for research, knowledge, and documents. The extension lets you view bookmarks and copy every URL in one click.
+Copy all bookmark URLs in one click, in order and one per line. Bookmarks are processed locally in your browser.
 
 ### Detailed description
 
-Ncurator is your AI work partner. Give it a task and let it research, use your local knowledge base, organize information, and create documents.
+Turn your bookmarks into a list of links. Open NCurator, click “Copy all URLs,” then paste into a note, spreadsheet, or document. You get one URL per line, in the same order as your bookmarks.
 
-The complete Ncurator experience is available on macOS and Windows. In your browser, Ncurator provides a simple, focused bookmark tool: view your browser bookmarks and copy every URL to the clipboard in one click. Each URL is placed on its own line, ready to save, organize, or continue working with in Ncurator.
+Before copying, check the total number of URLs, page titles, folder paths, and links. Bookmarks in nested folders are included.
 
-Browser extension features:
+The extension only reads bookmarks. It never creates, edits, or deletes them. It processes bookmarks locally in your browser and does not upload them or sync them with the desktop app. No sign-in is required.
 
-- View bookmark titles, folder paths, and URLs
-- Copy every bookmarked URL in one click
-- Preserve the browser's original bookmark order
-- Support nested bookmark folders
-- Process all bookmark data locally in the browser
+NCurator Desktop is an AI assistant for office work, video editing, coding, and everyday computer tasks. To work with your links there, paste the URLs you choose into the desktop app.
 
-Privacy:
-
-The extension only reads bookmarks. It never creates, changes, or deletes bookmark content. Bookmark titles, folders, and URLs are never sent to Ncurator or any third-party server. The extension contains no advertising, analytics, or tracking code.
-
-Visit the official website to download Ncurator for desktop and access the complete AI work partner experience.
+Available for Windows and macOS on Apple silicon.
+https://www.ncurator.com/en
 
 ### Certification information
 
@@ -103,32 +85,42 @@ Certification notes: This release is a new lightweight version of the existing b
 
 Test steps:
 
-1. Install the extension and click the Ncurator toolbar icon.
+1. Install the extension and click the NCurator toolbar icon.
 2. The popup displays the number and list of bookmarked URLs.
 3. Click “Copy all URLs.”
 4. Paste the clipboard into a text editor. Each URL should appear on its own line.
 
 ## 宣传资源
 
-所有发布图片均为 PNG。可编辑的 HTML、公开产品截图和官方 SVG Logo 位于 `store-assets/source/`。
+所有发布图片均为 PNG。宣传图 SVG、示例数据与插件预览 HTML、官方 SVG Logo 位于 `store-assets/source/`。
 
 Chrome：
 
 - `store-assets/chrome/icon-128.png`：128x128 商店图标
-- `store-assets/chrome/screenshot-1280x800-01.png`：馆长产品概览
-- `store-assets/chrome/screenshot-1280x800-02.png`：桌面端知识工作流程
-- `store-assets/chrome/screenshot-1280x800-03.png`：浏览器收藏夹工具
+- `store-assets/chrome/screenshot-1280x800-01.png`：查看收藏夹
+- `store-assets/chrome/screenshot-1280x800-02.png`：多层目录和原始顺序
+- `store-assets/chrome/screenshot-1280x800-03.png`：复制结果反馈
 - `store-assets/chrome/promo-440x280.png`：小宣传图
 - `store-assets/chrome/marquee-1400x560.png`：大宣传图
 
 Microsoft Edge：
 
 - `store-assets/edge/logo-300x300.png`：商店 Logo
-- `store-assets/edge/screenshot-1280x800-01.png`：馆长产品概览
-- `store-assets/edge/screenshot-1280x800-02.png`：桌面端知识工作流程
-- `store-assets/edge/screenshot-1280x800-03.png`：浏览器收藏夹工具
+- `store-assets/edge/screenshot-1280x800-01.png`：查看收藏夹
+- `store-assets/edge/screenshot-1280x800-02.png`：多层目录和原始顺序
+- `store-assets/edge/screenshot-1280x800-03.png`：复制结果反馈
 - `store-assets/edge/promo-440x280.png`：小宣传图
 - `store-assets/edge/promo-1400x560.png`：大宣传图
+
+中英文共用无字图标。中文图片在各商店目录，英文宣传图和截图在对应的 `en/` 子目录。截图使用本地示例书签，不读取真实浏览器数据。修改文案、组件或 SVG 后，在装有微软雅黑字体的环境运行以下命令。
+
+```bash
+npm ci
+npx playwright install chromium
+npm run assets:stores
+```
+
+图片导出只写入 `store-assets/`。在各商店详情页检查两套语言的说明、图标、截图和宣传图。由 manifest 提供的名称和简短说明需随新版安装包更新。
 
 ## 构建发布包
 

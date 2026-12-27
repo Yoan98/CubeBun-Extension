@@ -4,9 +4,13 @@
   <img src="./store-assets/source/logo/ncurator-logo.svg" alt="NCurator Browser Extension" width="108" />
 </p>
 
+![Copy bookmark URLs](./store-assets/chrome/en/marquee-1400x560.png)
+
 [简体中文](./README.md) · **English**
 
-The browser extension is maintained independently in this repository. For the desktop AI assistant's source and downloads, see [Yoan98/Ncurator](https://github.com/Yoan98/Ncurator).
+Copy all your bookmark URLs in one click. Paste them into a note, spreadsheet, or document, one URL per line and in their original order.
+
+[NCurator Desktop](https://github.com/Yoan98/Ncurator) is an AI assistant for office work, video editing, coding, and everyday computer tasks. To work with your links there, paste the URLs you choose into the app.
 
 ## Features
 
