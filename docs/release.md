@@ -24,7 +24,13 @@
 
 插件只读取收藏夹，不会新建、修改或删除书签。收藏夹数据在浏览器本地处理，不会自动上传或同步给桌面端。使用插件无需登录。
 
-馆长桌面端是处理电脑日常任务的 AI 助手，可以帮你编辑 Word、PPT 和 Excel，剪辑视频、编写代码。需要继续整理链接时，把想处理的网址粘贴到桌面端即可。
+认识馆长 AI 助手
+
+📄 办公、🎬 剪辑、💻 写代码，处理电脑大小事的 AI 助手。
+
+让馆长帮你整理资料、编辑文档、制作 PPT、处理 Excel、剪辑视频、编写代码，还可以通过手机远程安排电脑上的任务。
+
+下载馆长桌面端，解锁更多 AI 能力。
 
 桌面端支持 Windows 和 macOS（Apple 芯片）。
 https://www.guanzhangai.cn/zh
@@ -66,7 +72,13 @@ Before copying, check the total number of URLs, page titles, folder paths, and l
 
 The extension only reads bookmarks. It never creates, edits, or deletes them. It processes bookmarks locally in your browser and does not upload them or sync them with the desktop app. No sign-in is required.
 
-NCurator Desktop is an AI assistant for office work, video editing, coding, and everyday computer tasks. To work with your links there, paste the URLs you choose into the desktop app.
+Meet NCurator, your AI assistant
+
+📄 Office work, 🎬 video editing, 💻 coding, and everyday tasks on your computer.
+
+NCurator can organize your files, edit documents, create PowerPoint presentations, work with Excel spreadsheets, edit videos, and write code. You can also use your phone to give NCurator tasks to run on your computer.
+
+Download NCurator Desktop to do more with AI.
 
 Available for Windows and macOS on Apple silicon.
 https://www.ncurator.com/en
