@@ -1,7 +1,7 @@
-# 方丸子浏览器插件
+# CubeBun浏览器插件
 
 <p align="center">
-  <img src="./store-assets/source/logo/cubebun-logo.svg" alt="方丸子浏览器插件" width="108" />
+  <img src="./store-assets/source/logo/cubebun-logo.svg" alt="CubeBun浏览器插件" width="108" />
 </p>
 
 ![一键复制收藏夹网址](./store-assets/chrome/marquee-1400x560.png)
@@ -10,7 +10,7 @@
 
 一键复制收藏夹里的全部网址。粘贴到笔记、表格或文档时，每行一个，顺序不变。
 
-[方丸子桌面端](https://github.com/Yoan98/CubeBun) 是处理办公、剪辑、编程和电脑日常任务的 AI 助手。需要进一步整理时，把选中的链接粘贴到桌面端即可。
+[CubeBun桌面端](https://github.com/Yoan98/CubeBun) 是处理办公、剪辑、编程和电脑日常任务的 AI 助手。需要进一步整理时，把选中的链接粘贴到桌面端即可。
 
 ## 功能
 

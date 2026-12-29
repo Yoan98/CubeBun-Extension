@@ -10,7 +10,7 @@
 
 ### 名称
 
-方丸子 · 收藏夹助手
+CubeBun · 收藏夹助手
 
 ### 简短说明
 
@@ -18,19 +18,19 @@
 
 ### 详细说明
 
-想把收藏夹里的链接整理成一份清单？打开方丸子，点「复制全部网址」，再粘贴到笔记、表格或文档里。每行一个网址，顺序和收藏夹里一样。
+想把收藏夹里的链接整理成一份清单？打开CubeBun，点「复制全部网址」，再粘贴到笔记、表格或文档里。每行一个网址，顺序和收藏夹里一样。
 
 复制前，你可以在插件里查看网址总数、网页标题、所在文件夹和完整链接。多层文件夹中的网址也会一起复制。
 
 插件只读取收藏夹，不会新建、修改或删除书签。收藏夹数据在浏览器本地处理，不会自动上传或同步给桌面端。使用插件无需登录。
 
-认识方丸子桌面端
+认识CubeBun桌面端
 
 📄 办公、🎬 剪辑、💻 写代码，处理电脑大小事的 AI 助手。
 
-让方丸子帮你整理资料、编辑文档、制作 PPT、处理 Excel、剪辑视频、编写代码，还可以通过手机远程安排电脑上的任务。
+让CubeBun帮你整理资料、编辑文档、制作 PPT、处理 Excel、剪辑视频、编写代码，还可以通过手机远程安排电脑上的任务。
 
-下载方丸子桌面端，解锁更多 AI 能力。
+下载CubeBun桌面端，解锁更多 AI 能力。
 
 桌面端支持 Windows 和 macOS（Apple 芯片）。
 https://cubebun.com/zh
@@ -49,7 +49,7 @@ https://cubebun.com/zh
 
 测试步骤：
 
-1. 安装扩展并点击浏览器工具栏中的方丸子图标。
+1. 安装扩展并点击浏览器工具栏中的CubeBun图标。
 2. 弹窗会显示浏览器收藏夹中的网址数量和列表。
 3. 点击“复制全部网址”。
 4. 将剪贴板内容粘贴到文本编辑器，每个网址应单独占一行。
@@ -81,7 +81,7 @@ CubeBun can organize your files, edit documents, create PowerPoint presentations
 Download CubeBun Desktop to do more with AI.
 
 Available for Windows and macOS on Apple silicon.
-https://global.cubebun.com/en
+https://cubebun.com/en
 
 ### Certification information
 

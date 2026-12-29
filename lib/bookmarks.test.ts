@@ -12,7 +12,7 @@ describe("flattenBookmarks", () => {
             id: "1",
             title: "Bookmarks bar",
             children: [
-              { id: "2", title: "CubeBun", url: "https://global.cubebun.com" },
+              { id: "2", title: "CubeBun", url: "https://cubebun.com" },
               {
                 id: "3",
                 title: "Work",
@@ -30,7 +30,7 @@ describe("flattenBookmarks", () => {
       {
         id: "2",
         title: "CubeBun",
-        url: "https://global.cubebun.com",
+        url: "https://cubebun.com",
         folderPath: "Bookmarks bar",
       },
       {

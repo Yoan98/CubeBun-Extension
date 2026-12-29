@@ -18,7 +18,7 @@ type CopyState = "idle" | "copied" | "error";
 
 const WEBSITE_URL = chrome.i18n.getUILanguage().startsWith("zh")
   ? "https://cubebun.com/zh"
-  : "https://global.cubebun.com/en";
+  : "https://cubebun.com/en";
 
 function BookmarkList({ entries }: { entries: BookmarkEntry[] }) {
   if (entries.length === 0) {
