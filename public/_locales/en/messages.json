@@ -1,5 +1,5 @@
 {
-  "extensionName": { "message": "CubeBun: AI Assistant" },
+  "extensionName": { "message": "CubeBun: Bookmark Helper" },
   "extensionDescription": { "message": "Copy all bookmark URLs in one click, in order and one per line. Bookmarks are processed locally in your browser." },
   "browserCompanion": { "message": "Browser tool" },
   "bookmarkTitle": { "message": "Your bookmarks" },

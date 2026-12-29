@@ -2,7 +2,7 @@
 
 Last updated: December 29, 2026
 
-This policy applies to the "CubeBun: AI Assistant" extension for Chrome and Microsoft Edge.
+This policy applies to the "CubeBun: Bookmark Helper" extension for Chrome and Microsoft Edge.
 
 ## Information the extension accesses
 
@@ -34,7 +34,7 @@ For questions about this policy or the browser extension, email xiaoyuan9816@gma
 
 更新日期：2026 年 12 月 29 日
 
-本政策适用于“CubeBun AI 助手”Chrome 和 Microsoft Edge 浏览器扩展。
+本政策适用于“CubeBun · 收藏夹助手”Chrome 和 Microsoft Edge 浏览器扩展。
 
 ## 扩展访问的信息
 

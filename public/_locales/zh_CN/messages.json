@@ -1,5 +1,5 @@
 {
-  "extensionName": { "message": "CubeBun AI 助手" },
+  "extensionName": { "message": "CubeBun · 收藏夹助手" },
   "extensionDescription": { "message": "查看多层收藏夹，一键按原顺序复制全部网址，每行一个。收藏夹数据仅在浏览器本地处理。" },
   "browserCompanion": { "message": "浏览器工具" },
   "bookmarkTitle": { "message": "你的收藏夹" },

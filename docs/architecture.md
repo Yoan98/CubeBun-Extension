@@ -6,8 +6,8 @@
 
 插件名称：
 
-- 中文：CubeBun AI 助手
-- 英文：CubeBun: AI Assistant
+- 中文：CubeBun · 收藏夹助手
+- 英文：CubeBun: Bookmark Helper
 
 插件提供一个简单的收藏夹工具：
 
@@ -15,7 +15,7 @@
 - 支持多层收藏夹目录
 - 保持浏览器中的原始排列顺序
 - 一键复制全部网址，每行一个
-- 桌面端入口按浏览器界面语言打开 CubeBun 官网，中文前往[CubeBun 中文页](https://cubebun.com/zh)，其他语言前往 [CubeBun 英文页](https://cubebun.com/en)
+- 桌面端入口按浏览器界面语言打开 CubeBun 官网，中文前往[CubeBun 中文页](https://www.guanzhangai.cn/zh)，其他语言前往 [CubeBun 英文页](https://www.ncurator.com/en)
 
 桌面端的公开介绍仅用于品牌展示。插件不依赖桌面端，也不与桌面端交换数据。
 

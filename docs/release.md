@@ -6,13 +6,15 @@
 
 安装包版本以 `package.json` 为准。Chrome 和 Edge 分别维护商店详情。上传后核对安装包、两种语言的名称、简短说明、详细说明和桌面端入口。
 
-1.0.3 的中英文详细说明沿用 Chrome 线上 1.0.1 的六段原文，仅替换品牌名称和官网地址。以本页为准。商店的官网字段使用 https://cubebun.com/ ，弹窗按浏览器界面语言前往中文或英文官网。安装包发布脚本不会替换商店详情。
+1.0.5 的中英文详细说明沿用 Chrome 线上 1.0.1 的六段原文，仅更新品牌名称。官网启用前，弹窗与详细说明沿用旧版的中英文网址。商店主页字段保留 https://github.com/Yoan98/CubeBun-Extension 。安装包发布脚本不会替换商店详情。
+
+新站可访问后，将弹窗、双语 README、商店说明和宣传图示例链接分别切换到 https://cubebun.com/zh 和 https://cubebun.com/en 。更新两家商店的主页字段并发布新的安装包，复核跳转和语言。
 
 ## 商店文案（简体中文）
 
 ### 名称
 
-CubeBun AI 助手
+CubeBun · 收藏夹助手
 
 ### 简短说明
 
@@ -31,7 +33,7 @@ CubeBun桌面端不仅支持知识库检索，还能帮你处理办公文档、�
 插件仅在浏览器本地读取和处理书签，不会修改、删除、上传或自动同步书签，无需登录。
 
 CubeBun桌面端支持 Windows 和 macOS（Apple 芯片）。
-https://cubebun.com/zh
+https://www.guanzhangai.cn/zh
 
 ### 审核资料
 
@@ -43,7 +45,7 @@ https://cubebun.com/zh
 
 数据使用：插件会在本地访问收藏夹数据，但不会收集、保存、上传、出售或与第三方共享这些数据。
 
-审核备注：本次更新调整扩展名称、展示素材与桌面端官网链接。插件仍仅在本地查看和复制收藏夹网址，权限不变，无需登录或测试账号。
+审核备注：本次更新调整扩展名称和展示素材，保留原有桌面端官网链接。插件仍仅在本地查看和复制收藏夹网址，权限不变，无需登录或测试账号。
 
 测试步骤：
 
@@ -56,7 +58,7 @@ https://cubebun.com/zh
 
 ### Name
 
-CubeBun: AI Assistant
+CubeBun: Bookmark Helper
 
 ### Short description
 
@@ -75,7 +77,7 @@ Beyond knowledge base search, CubeBun Desktop can help you work with office docu
 The extension only reads and processes bookmarks locally in your browser. It does not edit, delete, upload, or automatically sync bookmarks. No sign-in is required.
 
 CubeBun Desktop is available for Windows and macOS on Apple silicon.
-https://cubebun.com/en
+https://www.ncurator.com/en
 
 ### Certification information
 
@@ -87,7 +89,7 @@ Remote code: No remote code is used. All executable code is included in the subm
 
 Data usage: The extension accesses bookmark data locally but does not collect, store, upload, sell, or share it with third parties.
 
-Certification notes: This update changes the extension name, store artwork, and desktop website links. The extension still reads and copies bookmark URLs locally with the same bookmarks permission. No account is required.
+Certification notes: This update changes the extension name and store artwork. The desktop website links are unchanged. The extension still reads and copies bookmark URLs locally with the same bookmarks permission. No account is required.
 
 Test steps:
 
