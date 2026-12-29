@@ -12,7 +12,7 @@ describe("flattenBookmarks", () => {
             id: "1",
             title: "Bookmarks bar",
             children: [
-              { id: "2", title: "Ncurator", url: "https://ncurator.com" },
+              { id: "2", title: "CubeBun", url: "https://global.cubebun.com" },
               {
                 id: "3",
                 title: "Work",
@@ -29,8 +29,8 @@ describe("flattenBookmarks", () => {
     expect(entries).toEqual([
       {
         id: "2",
-        title: "Ncurator",
-        url: "https://ncurator.com",
+        title: "CubeBun",
+        url: "https://global.cubebun.com",
         folderPath: "Bookmarks bar",
       },
       {

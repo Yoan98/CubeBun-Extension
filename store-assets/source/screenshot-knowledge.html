@@ -1,20 +1,20 @@
 <!doctype html>
 <html lang="zh-CN">
   <meta charset="utf-8"/>
-  <title>馆长 · 保留目录顺序</title>
+  <title>方丸子 · 保留目录顺序</title>
   <link rel="stylesheet" href="./screenshot.css" />
   <body>
     <div class="copy">
-      <div class="brand"><img src="./logo/ncurator-logo.svg" alt="" />馆长</div>
+      <div class="brand"><img src="./logo/cubebun-logo.svg" alt="" />方丸子</div>
       <h1>保留目录顺序</h1>
       <p>多层收藏夹里的链接，依然按原顺序排列。<br/>查看每条网址所在的文件夹。</p>
       <img class="buddy" src="./media/partner-1.svg" alt="" />
     </div>
-    <iframe src="./preview.html?nested=1" title="馆长浏览器插件"></iframe>
+    <iframe src="./preview.html?nested=1" title="方丸子浏览器插件"></iframe>
     <script>
       if (new URLSearchParams(location.search).get("lang") === "en") {
         document.documentElement.lang = "en";
-        document.querySelector(".brand").lastChild.textContent = "NCurator";
+        document.querySelector(".brand").lastChild.textContent = "CubeBun";
         document.querySelector("h1").textContent = "Nested folders";
         document.querySelector("p").innerHTML = "Find each link in its original folder.<br/>Keep the same order when you copy.";
         const iframe = document.querySelector("iframe");

@@ -1,7 +1,7 @@
-# 馆长浏览器插件
+# 方丸子浏览器插件
 
 <p align="center">
-  <img src="./store-assets/source/logo/ncurator-logo.svg" alt="馆长浏览器插件" width="108" />
+  <img src="./store-assets/source/logo/cubebun-logo.svg" alt="方丸子浏览器插件" width="108" />
 </p>
 
 ![一键复制收藏夹网址](./store-assets/chrome/marquee-1400x560.png)
@@ -10,7 +10,7 @@
 
 一键复制收藏夹里的全部网址。粘贴到笔记、表格或文档时，每行一个，顺序不变。
 
-[馆长桌面端](https://github.com/Yoan98/Ncurator) 是处理办公、剪辑、编程和电脑日常任务的 AI 助手。需要进一步整理时，把选中的链接粘贴到桌面端即可。
+[方丸子桌面端](https://github.com/Yoan98/CubeBun) 是处理办公、剪辑、编程和电脑日常任务的 AI 助手。需要进一步整理时，把选中的链接粘贴到桌面端即可。
 
 ## 功能
 
@@ -22,15 +22,15 @@
 - 收藏夹数据只在浏览器本地处理，不上传、不跟踪，也不与桌面端交换数据。
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/ncurator-knowledge-base-a/jdlfflbeekclkgcckcfombmfojmcdeio?hl=zh-CN">安装到 Chrome</a> ·
+  <a href="https://chromewebstore.google.com/detail/jdlfflbeekclkgcckcfombmfojmcdeio?hl=zh-CN">安装到 Chrome</a> ·
   <a href="https://microsoftedge.microsoft.com/addons/detail/hkdfdbpkmkpooopbkdghecbaipeoijpj">安装到 Microsoft Edge</a>
 </p>
 
 ## 本地开发
 
 ```bash
-git clone https://github.com/Yoan98/Ncurator-Extension.git
-cd Ncurator-Extension
+git clone https://github.com/Yoan98/CubeBun-Extension.git
+cd CubeBun-Extension
 npm install
 npm run dev
 ```

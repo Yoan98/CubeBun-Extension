@@ -1,20 +1,20 @@
 <!doctype html>
 <html lang="zh-CN">
   <meta charset="utf-8"/>
-  <title>馆长 · 查看收藏夹</title>
+  <title>方丸子 · 查看收藏夹</title>
   <link rel="stylesheet" href="./screenshot.css" />
   <body>
     <div class="copy">
-      <div class="brand"><img src="./logo/ncurator-logo.svg" alt="" />馆长</div>
+      <div class="brand"><img src="./logo/cubebun-logo.svg" alt="" />方丸子</div>
       <h1>查看收藏夹</h1>
       <p>一眼看清标题、目录和网址。<br/>浏览器内处理，不上传收藏内容。</p>
       <img class="buddy" src="./media/partner-0.svg" alt="" />
     </div>
-    <iframe src="./preview.html" title="馆长浏览器插件"></iframe>
+    <iframe src="./preview.html" title="方丸子浏览器插件"></iframe>
     <script>
       if (new URLSearchParams(location.search).get("lang") === "en") {
         document.documentElement.lang = "en";
-        document.querySelector(".brand").lastChild.textContent = "NCurator";
+        document.querySelector(".brand").lastChild.textContent = "CubeBun";
         document.querySelector("h1").textContent = "Your bookmarks";
         document.querySelector("p").innerHTML = "See each title, folder, and URL.<br/>Bookmarks stay in your browser.";
         const iframe = document.querySelector("iframe");

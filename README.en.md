@@ -1,7 +1,7 @@
-# NCurator Browser Extension
+# CubeBun Browser Extension
 
 <p align="center">
-  <img src="./store-assets/source/logo/ncurator-logo.svg" alt="NCurator Browser Extension" width="108" />
+  <img src="./store-assets/source/logo/cubebun-logo.svg" alt="CubeBun Browser Extension" width="108" />
 </p>
 
 ![Copy bookmark URLs](./store-assets/chrome/en/marquee-1400x560.png)
@@ -10,7 +10,7 @@
 
 Copy all your bookmark URLs in one click. Paste them into a note, spreadsheet, or document, one URL per line and in their original order.
 
-[NCurator Desktop](https://github.com/Yoan98/Ncurator) is an AI assistant for office work, video editing, coding, and everyday computer tasks. To work with your links there, paste the URLs you choose into the app.
+[CubeBun Desktop](https://github.com/Yoan98/CubeBun) is an AI assistant for office work, video editing, coding, and everyday computer tasks. To work with your links there, paste the URLs you choose into the app.
 
 ## Features
 
@@ -22,15 +22,15 @@ The browser extension is a lightweight bookmark utility for your information-org
 - Processes bookmark data locally in the browser. It does not upload, track, or exchange bookmark data with the desktop app.
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/ncurator-knowledge-base-a/jdlfflbeekclkgcckcfombmfojmcdeio?hl=zh-CN">Install for Chrome</a> ·
+  <a href="https://chromewebstore.google.com/detail/jdlfflbeekclkgcckcfombmfojmcdeio?hl=en">Install for Chrome</a> ·
   <a href="https://microsoftedge.microsoft.com/addons/detail/hkdfdbpkmkpooopbkdghecbaipeoijpj">Install for Microsoft Edge</a>
 </p>
 
 ## Local development
 
 ```bash
-git clone https://github.com/Yoan98/Ncurator-Extension.git
-cd Ncurator-Extension
+git clone https://github.com/Yoan98/CubeBun-Extension.git
+cd CubeBun-Extension
 npm install
 npm run dev
 ```

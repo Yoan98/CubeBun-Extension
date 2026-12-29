@@ -10,7 +10,7 @@
 
 ### 名称
 
-馆长 AI 助手
+方丸子 · 收藏夹助手
 
 ### 简短说明
 
@@ -18,22 +18,22 @@
 
 ### 详细说明
 
-想把收藏夹里的链接整理成一份清单？打开馆长，点「复制全部网址」，再粘贴到笔记、表格或文档里。每行一个网址，顺序和收藏夹里一样。
+想把收藏夹里的链接整理成一份清单？打开方丸子，点「复制全部网址」，再粘贴到笔记、表格或文档里。每行一个网址，顺序和收藏夹里一样。
 
 复制前，你可以在插件里查看网址总数、网页标题、所在文件夹和完整链接。多层文件夹中的网址也会一起复制。
 
 插件只读取收藏夹，不会新建、修改或删除书签。收藏夹数据在浏览器本地处理，不会自动上传或同步给桌面端。使用插件无需登录。
 
-认识馆长 AI 助手
+认识方丸子桌面端
 
 📄 办公、🎬 剪辑、💻 写代码，处理电脑大小事的 AI 助手。
 
-让馆长帮你整理资料、编辑文档、制作 PPT、处理 Excel、剪辑视频、编写代码，还可以通过手机远程安排电脑上的任务。
+让方丸子帮你整理资料、编辑文档、制作 PPT、处理 Excel、剪辑视频、编写代码，还可以通过手机远程安排电脑上的任务。
 
-下载馆长桌面端，解锁更多 AI 能力。
+下载方丸子桌面端，解锁更多 AI 能力。
 
 桌面端支持 Windows 和 macOS（Apple 芯片）。
-https://www.guanzhangai.cn/zh
+https://cubebun.com/zh
 
 ### 审核资料
 
@@ -45,11 +45,11 @@ https://www.guanzhangai.cn/zh
 
 数据使用：插件会在本地访问收藏夹数据，但不会收集、保存、上传、出售或与第三方共享这些数据。
 
-审核备注：此版本是原有浏览器扩展的全新轻量版本。旧版浏览器 AI 功能已迁移至桌面端，当前扩展只提供收藏夹网址查看和复制功能。新版删除了不再需要的网页访问、脚本注入和侧边栏权限，只保留读取收藏夹所必需的 `bookmarks` 权限。插件不修改收藏夹，不收集或上传用户数据，无需登录或测试账号。
+审核备注：本次更新调整扩展名称、展示素材与桌面端官网链接。插件仍仅在本地查看和复制收藏夹网址，权限不变，无需登录或测试账号。
 
 测试步骤：
 
-1. 安装扩展并点击浏览器工具栏中的馆长图标。
+1. 安装扩展并点击浏览器工具栏中的方丸子图标。
 2. 弹窗会显示浏览器收藏夹中的网址数量和列表。
 3. 点击“复制全部网址”。
 4. 将剪贴板内容粘贴到文本编辑器，每个网址应单独占一行。
@@ -58,7 +58,7 @@ https://www.guanzhangai.cn/zh
 
 ### Name
 
-NCurator: AI Assistant
+CubeBun: Bookmark Helper
 
 ### Short description
 
@@ -66,22 +66,22 @@ Copy all bookmark URLs in one click, in order and one per line. Bookmarks are pr
 
 ### Detailed description
 
-Turn your bookmarks into a list of links. Open NCurator, click “Copy all URLs,” then paste into a note, spreadsheet, or document. You get one URL per line, in the same order as your bookmarks.
+Turn your bookmarks into a list of links. Open CubeBun, click “Copy all URLs,” then paste into a note, spreadsheet, or document. You get one URL per line, in the same order as your bookmarks.
 
 Before copying, check the total number of URLs, page titles, folder paths, and links. Bookmarks in nested folders are included.
 
 The extension only reads bookmarks. It never creates, edits, or deletes them. It processes bookmarks locally in your browser and does not upload them or sync them with the desktop app. No sign-in is required.
 
-Meet NCurator, your AI assistant
+Meet CubeBun, your AI assistant
 
 📄 Office work, 🎬 video editing, 💻 coding, and everyday tasks on your computer.
 
-NCurator can organize your files, edit documents, create PowerPoint presentations, work with Excel spreadsheets, edit videos, and write code. You can also use your phone to give NCurator tasks to run on your computer.
+CubeBun can organize your files, edit documents, create PowerPoint presentations, work with Excel spreadsheets, edit videos, and write code. You can also use your phone to give CubeBun tasks to run on your computer.
 
-Download NCurator Desktop to do more with AI.
+Download CubeBun Desktop to do more with AI.
 
 Available for Windows and macOS on Apple silicon.
-https://www.ncurator.com/en
+https://global.cubebun.com/en
 
 ### Certification information
 
@@ -93,11 +93,11 @@ Remote code: No remote code is used. All executable code is included in the subm
 
 Data usage: The extension accesses bookmark data locally but does not collect, store, upload, sell, or share it with third parties.
 
-Certification notes: This release is a new lightweight version of the existing browser extension. The previous browser-based AI features have moved to the desktop app. The current extension only displays bookmark URLs and copies them to the clipboard. This release removes unnecessary website access, script injection, and side-panel permissions, retaining only the `bookmarks` permission required for its core function. No login or test account is required.
+Certification notes: This update changes the extension name, store artwork, and desktop website links. The extension still reads and copies bookmark URLs locally with the same bookmarks permission. No account is required.
 
 Test steps:
 
-1. Install the extension and click the NCurator toolbar icon.
+1. Install the extension and click the CubeBun toolbar icon.
 2. The popup displays the number and list of bookmarked URLs.
 3. Click “Copy all URLs.”
 4. Paste the clipboard into a text editor. Each URL should appear on its own line.

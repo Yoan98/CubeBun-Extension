@@ -17,8 +17,8 @@ type LoadState = "loading" | "ready" | "error";
 type CopyState = "idle" | "copied" | "error";
 
 const WEBSITE_URL = chrome.i18n.getUILanguage().startsWith("zh")
-  ? "https://www.guanzhangai.cn/zh"
-  : "https://www.ncurator.com/en";
+  ? "https://cubebun.com/zh"
+  : "https://global.cubebun.com/en";
 
 function BookmarkList({ entries }: { entries: BookmarkEntry[] }) {
   if (entries.length === 0) {

@@ -1,5 +1,5 @@
 {
-  "extensionName": { "message": "NCurator: AI Assistant" },
+  "extensionName": { "message": "CubeBun: Bookmark Helper" },
   "extensionDescription": { "message": "Copy all bookmark URLs in one click, in order and one per line. Bookmarks are processed locally in your browser." },
   "browserCompanion": { "message": "Browser tool" },
   "bookmarkTitle": { "message": "Your bookmarks" },
@@ -13,7 +13,7 @@
   "emptyTitle": { "message": "No bookmark URLs yet" },
   "emptyDescription": { "message": "Bookmarks you add will appear here." },
   "privacyNote": { "message": "Read locally. Never modified, saved, or uploaded." },
-  "desktopTitle": { "message": "NCurator Desktop" },
+  "desktopTitle": { "message": "CubeBun Desktop" },
   "desktopDescription": { "message": "Office work, video editing, and coding" },
   "learnDesktop": { "message": "Learn more" }
 }
