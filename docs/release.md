@@ -30,10 +30,10 @@ CubeBun · 收藏夹助手
 
 让CubeBun帮你整理资料、编辑文档、制作 PPT、处理 Excel、剪辑视频、编写代码，还可以通过手机远程安排电脑上的任务。
 
-下载CubeBun桌面端，解锁更多 AI 能力。
+在 GitHub 了解 CubeBun 桌面端和已发布的版本。
 
 桌面端支持 Windows 和 macOS（Apple 芯片）。
-https://cubebun.com/zh
+https://github.com/Yoan98/CubeBun
 
 ### 审核资料
 
@@ -45,7 +45,7 @@ https://cubebun.com/zh
 
 数据使用：插件会在本地访问收藏夹数据，但不会收集、保存、上传、出售或与第三方共享这些数据。
 
-审核备注：本次更新调整扩展名称、展示素材与桌面端官网链接。插件仍仅在本地查看和复制收藏夹网址，权限不变，无需登录或测试账号。
+审核备注：本次更新调整扩展名称、展示素材与桌面端项目链接。插件仍仅在本地查看和复制收藏夹网址，权限不变，无需登录或测试账号。
 
 测试步骤：
 
@@ -78,10 +78,10 @@ Meet CubeBun, your AI assistant
 
 CubeBun can organize your files, edit documents, create PowerPoint presentations, work with Excel spreadsheets, edit videos, and write code. You can also use your phone to give CubeBun tasks to run on your computer.
 
-Download CubeBun Desktop to do more with AI.
+Explore CubeBun Desktop and available releases on GitHub.
 
 Available for Windows and macOS on Apple silicon.
-https://cubebun.com/en
+https://github.com/Yoan98/CubeBun/blob/main/README.en.md
 
 ### Certification information
 
@@ -93,7 +93,7 @@ Remote code: No remote code is used. All executable code is included in the subm
 
 Data usage: The extension accesses bookmark data locally but does not collect, store, upload, sell, or share it with third parties.
 
-Certification notes: This update changes the extension name, store artwork, and desktop website links. The extension still reads and copies bookmark URLs locally with the same bookmarks permission. No account is required.
+Certification notes: This update changes the extension name, store artwork, and desktop project links. The extension still reads and copies bookmark URLs locally with the same bookmarks permission. No account is required.
 
 Test steps:
 
