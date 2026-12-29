@@ -4,7 +4,15 @@
 
 ## 版本与提审
 
-安装包版本以 `package.json` 为准。Chrome 和 Edge 分别在各自的开发者后台维护商店详情。安装包、商店详情草稿和线上版本独立核对。详细说明只描述扩展自身的功能和操作，不混入桌面应用推广。保存草稿后，重新加载并逐个核对中英文描述，再提交审核。
+安装包版本以 `package.json` 为准。Chrome 和 Edge 分别在各自的开发者后台维护商店详情。安装包、商店详情草稿和线上版本独立核对。详细说明先讲清扩展的用途与操作，再说明如何手动把链接粘贴到 CubeBun 桌面端。不要把桌面端功能列成扩展功能。保存草稿后，重新加载并逐个核对中英文描述，再提交审核。
+
+## 提审与官网入口
+
+1.0.2 送审时使用的中英文文案见 [970ec2a](https://github.com/Yoan98/CubeBun-Extension/blob/970ec2a/docs/release.md)。下方是下一次更新商店详情的文案。安装包发布脚本不会替换商店详情。
+
+- 1.0.2 弹窗底部的「了解桌面版」按浏览器语言打开 [中文产品介绍](https://github.com/Yoan98/CubeBun)或[英文产品介绍](https://github.com/Yoan98/CubeBun/blob/main/README.en.md)。
+- 官网可访问后，在 Chrome 和 Edge 商店的产品网站字段填写经核验的官网地址。中文页面用 `https://cubebun.com/zh`，英文页面用 `https://cubebun.com/en`。只支持一个网址时用 `https://cubebun.com/`，先验证落地页可切换语言并能找到扩展说明。
+- 同步更新 `entrypoints/popup/App.tsx`、双语 README 和架构说明。弹窗链接包含在安装包里，需另发新版。在两个浏览器验证中文和英文入口，不传入收藏夹内容。
 
 ## 商店文案（简体中文）
 
@@ -30,6 +38,8 @@ CubeBun 收藏夹助手可以把浏览器收藏夹里的全部网址复制到剪
 列表按收藏夹原有顺序排列，包含子文件夹里的书签。同一网址如果收藏了两次，清单中也会保留两条。收藏夹为空时，可以先收藏一个网页，再重新打开弹窗。
 
 扩展使用书签权限在浏览器本地读取收藏夹，不会修改、删除、另存或上传书签。无需登录，也无需安装桌面应用。
+
+想把收藏的网址整理成资料清单？复制后，挑出需要的链接，粘贴到 CubeBun 桌面端，让 AI 按主题分组并整理成表格。插件不会自动同步书签。点击弹窗底部的「了解桌面版」即可查看产品介绍。
 
 ### 审核资料
 
@@ -74,6 +84,8 @@ How to copy your bookmarks
 The list follows the order of your bookmark folders and includes bookmarks in subfolders. If you saved the same URL twice, both entries appear in the list. If you have no bookmarks, save a page and reopen the popup.
 
 The extension uses the bookmarks permission to read your bookmarks locally in the browser. It does not change, delete, store or upload them. No account or desktop application is required.
+
+To organize a reading list, paste the links you choose into CubeBun Desktop and ask the AI to group them by topic in a table. The extension never syncs bookmarks automatically. Select “Learn more” at the bottom of the popup to explore CubeBun Desktop.
 
 ### Certification information
 

@@ -10,7 +10,7 @@
 
 一键复制收藏夹里的全部网址。粘贴到笔记、表格或文档时，每行一个，顺序不变。
 
-[CubeBun桌面端](https://github.com/Yoan98/CubeBun) 是处理办公、剪辑、编程和电脑日常任务的 AI 助手。需要进一步整理时，把选中的链接粘贴到桌面端即可。
+[用 CubeBun 桌面端整理资料](#用-cubebun-桌面端整理资料) · [下载桌面端](https://github.com/Yoan98/CubeBun/releases)
 
 ## 功能
 
@@ -25,6 +25,14 @@
   <a href="https://chromewebstore.google.com/detail/jdlfflbeekclkgcckcfombmfojmcdeio?hl=zh-CN">安装到 Chrome</a> ·
   <a href="https://microsoftedge.microsoft.com/addons/detail/hkdfdbpkmkpooopbkdghecbaipeoijpj">安装到 Microsoft Edge</a>
 </p>
+
+## 用 CubeBun 桌面端整理资料
+
+[CubeBun 桌面端](https://github.com/Yoan98/CubeBun) 可以帮你处理文档、剪视频和写代码。比如，你刚收藏了一批调研资料，可以把需要的网址粘贴到桌面端，试试这句话。
+
+> 按主题把这些链接整理成一张表。同一网址只保留一条，看不出主题的放到「待确认」。
+
+你也可以从插件底部的「了解桌面版」查看介绍。
 
 ## 本地开发
 

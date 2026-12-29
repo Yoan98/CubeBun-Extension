@@ -10,7 +10,7 @@
 
 Copy all your bookmark URLs in one click. Paste them into a note, spreadsheet, or document, one URL per line and in their original order.
 
-[CubeBun Desktop](https://github.com/Yoan98/CubeBun) is an AI assistant for office work, video editing, coding, and everyday computer tasks. To work with your links there, paste the URLs you choose into the app.
+[Organize research with CubeBun Desktop](#organize-research-with-cubebun-desktop) · [Download the app](https://github.com/Yoan98/CubeBun/releases)
 
 ## Features
 
@@ -25,6 +25,14 @@ The browser extension is a lightweight bookmark utility for your information-org
   <a href="https://chromewebstore.google.com/detail/jdlfflbeekclkgcckcfombmfojmcdeio?hl=en">Install for Chrome</a> ·
   <a href="https://microsoftedge.microsoft.com/addons/detail/hkdfdbpkmkpooopbkdghecbaipeoijpj">Install for Microsoft Edge</a>
 </p>
+
+## Organize research with CubeBun Desktop
+
+[CubeBun Desktop](https://github.com/Yoan98/CubeBun/blob/main/README.en.md) helps you work on documents, edit videos, and write code. If you’ve just collected research links, paste the ones you want into the desktop app and try this prompt.
+
+> Group these links by topic in a table. Keep each URL once. Put links with an unclear topic under “To review”.
+
+Select **Learn more** at the bottom of the extension popup to explore the desktop app.
 
 ## Local development
 
