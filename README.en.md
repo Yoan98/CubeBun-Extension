@@ -10,7 +10,7 @@
 
 Copy all your bookmark URLs in one click. Paste them into a note, spreadsheet, or document, one URL per line and in their original order.
 
-[Organize research with CubeBun Desktop](#organize-research-with-cubebun-desktop) · [Download the app](https://github.com/Yoan98/CubeBun/releases)
+[Organize research with CubeBun Desktop](#organize-research-with-cubebun-desktop) · [Download the app](https://cubebun.com/en)
 
 ## Features
 
@@ -28,7 +28,7 @@ The browser extension is a lightweight bookmark utility for your information-org
 
 ## Organize research with CubeBun Desktop
 
-[CubeBun Desktop](https://github.com/Yoan98/CubeBun/blob/main/README.en.md) helps you work on documents, edit videos, and write code. If you’ve just collected research links, paste the ones you want into the desktop app and try this prompt.
+[CubeBun Desktop](https://cubebun.com/en) helps you work on documents, edit videos, and write code. If you’ve just collected research links, paste the ones you want into the desktop app and try this prompt.
 
 > Group these links by topic in a table. Keep each URL once. Put links with an unclear topic under “To review”.
 

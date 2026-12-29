@@ -17,8 +17,8 @@ type LoadState = "loading" | "ready" | "error";
 type CopyState = "idle" | "copied" | "error";
 
 const WEBSITE_URL = chrome.i18n.getUILanguage().startsWith("zh")
-  ? "https://github.com/Yoan98/CubeBun"
-  : "https://github.com/Yoan98/CubeBun/blob/main/README.en.md";
+  ? "https://cubebun.com/zh"
+  : "https://cubebun.com/en";
 
 function BookmarkList({ entries }: { entries: BookmarkEntry[] }) {
   if (entries.length === 0) {

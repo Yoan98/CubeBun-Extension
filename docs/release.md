@@ -4,21 +4,15 @@
 
 ## 版本与提审
 
-安装包版本以 `package.json` 为准。Chrome 和 Edge 分别在各自的开发者后台维护商店详情。安装包、商店详情草稿和线上版本独立核对。详细说明先讲清扩展的用途与操作，再说明如何手动把链接粘贴到 CubeBun 桌面端。不要把桌面端功能列成扩展功能。保存草稿后，重新加载并逐个核对中英文描述，再提交审核。
+安装包版本以 `package.json` 为准。Chrome 和 Edge 分别维护商店详情。上传后核对安装包、两种语言的名称、简短说明、详细说明和桌面端入口。
 
-## 提审与官网入口
-
-1.0.2 送审时使用的中英文文案见 [970ec2a](https://github.com/Yoan98/CubeBun-Extension/blob/970ec2a/docs/release.md)。下方是下一次更新商店详情的文案。安装包发布脚本不会替换商店详情。
-
-- 1.0.2 弹窗底部的「了解桌面版」按浏览器语言打开 [中文产品介绍](https://github.com/Yoan98/CubeBun)或[英文产品介绍](https://github.com/Yoan98/CubeBun/blob/main/README.en.md)。
-- 官网可访问后，在 Chrome 和 Edge 商店的产品网站字段填写经核验的官网地址。中文页面用 `https://cubebun.com/zh`，英文页面用 `https://cubebun.com/en`。只支持一个网址时用 `https://cubebun.com/`，先验证落地页可切换语言并能找到扩展说明。
-- 同步更新 `entrypoints/popup/App.tsx`、双语 README 和架构说明。弹窗链接包含在安装包里，需另发新版。在两个浏览器验证中文和英文入口，不传入收藏夹内容。
+1.0.3 的中英文详细说明沿用 Chrome 线上 1.0.1 的六段原文，仅替换品牌名称和官网地址。以本页为准。商店的官网字段使用 https://cubebun.com/ ，弹窗按浏览器界面语言前往中文或英文官网。安装包发布脚本不会替换商店详情。
 
 ## 商店文案（简体中文）
 
 ### 名称
 
-CubeBun · 收藏夹助手
+CubeBun AI 助手
 
 ### 简短说明
 
@@ -26,20 +20,18 @@ CubeBun · 收藏夹助手
 
 ### 详细说明
 
-CubeBun 收藏夹助手可以把浏览器收藏夹里的全部网址复制到剪贴板，每行一个网址。粘贴到笔记里就能得到一份链接清单，粘贴到表格的一列里就能逐行整理。
+想把收藏夹里的链接整理成一份清单？打开CubeBun，点「复制全部网址」，即可一键复制收藏夹中的网页链接，每行一个网址，保留原有顺序。
 
-如何复制网址
+复制前，你可以查看网址总数、网页标题、所在文件夹和完整链接，支持多层文件夹。
 
-1. 点击浏览器工具栏中的 CubeBun 扩展图标。
-2. 在弹窗里查看网址总数，滚动列表查看每条书签的网页标题、文件夹路径和网址。
-3. 点击「复制全部网址」，按钮会显示已复制的网址数量。
-4. 在文本编辑器或表格中粘贴。复制的内容只有网址，网页标题和文件夹名称仅在弹窗里显示。
+复制后的网址可以粘贴到笔记、表格或文档中，也可以粘贴到CubeBun桌面端，用于配置网页采集任务，将收藏的网页整理为本地知识资料。
 
-列表按收藏夹原有顺序排列，包含子文件夹里的书签。同一网址如果收藏了两次，清单中也会保留两条。收藏夹为空时，可以先收藏一个网页，再重新打开弹窗。
+CubeBun桌面端不仅支持知识库检索，还能帮你处理办公文档、制作 PPT、操作 Excel、剪辑视频、编写代码，以及通过手机远程安排电脑上的任务。
 
-扩展使用书签权限在浏览器本地读取收藏夹，不会修改、删除、另存或上传书签。无需登录，也无需安装桌面应用。
+插件仅在浏览器本地读取和处理书签，不会修改、删除、上传或自动同步书签，无需登录。
 
-想把收藏的网址整理成资料清单？复制后，挑出需要的链接，粘贴到 CubeBun 桌面端，让 AI 按主题分组并整理成表格。插件不会自动同步书签。点击弹窗底部的「了解桌面版」即可查看产品介绍。
+CubeBun桌面端支持 Windows 和 macOS（Apple 芯片）。
+https://cubebun.com/zh
 
 ### 审核资料
 
@@ -51,7 +43,7 @@ CubeBun 收藏夹助手可以把浏览器收藏夹里的全部网址复制到剪
 
 数据使用：插件会在本地访问收藏夹数据，但不会收集、保存、上传、出售或与第三方共享这些数据。
 
-审核备注：本次更新调整扩展名称、展示素材与桌面端项目链接。插件仍仅在本地查看和复制收藏夹网址，权限不变，无需登录或测试账号。
+审核备注：本次更新调整扩展名称、展示素材与桌面端官网链接。插件仍仅在本地查看和复制收藏夹网址，权限不变，无需登录或测试账号。
 
 测试步骤：
 
@@ -64,7 +56,7 @@ CubeBun 收藏夹助手可以把浏览器收藏夹里的全部网址复制到剪
 
 ### Name
 
-CubeBun: Bookmark Helper
+CubeBun: AI Assistant
 
 ### Short description
 
@@ -72,20 +64,18 @@ Copy all bookmark URLs in one click, in order and one per line. Bookmarks are pr
 
 ### Detailed description
 
-CubeBun Bookmark Helper copies all your browser bookmark URLs to the clipboard as a plain text list. Each URL appears on a separate line, so you can paste the list into a note or a spreadsheet column.
+Want to turn your bookmarks into a list of links? Open CubeBun and click “Copy all URLs” to copy your bookmark links in one click, with one URL per line and the original order preserved.
 
-How to copy your bookmarks
+Before copying, you can view the total number of URLs, page titles, folder paths, and complete links, including bookmarks in nested folders.
 
-1. Click the CubeBun extension icon in the browser toolbar.
-2. Review the bookmark count and scroll through the list. Each entry shows the page title, folder path and URL.
-3. Click “Copy all URLs”. The button shows how many URLs were copied.
-4. Paste into a text editor or spreadsheet. Only the URLs are copied. Page titles and folder names stay in the popup.
+Paste the copied URLs into a note, spreadsheet, or document. You can also paste them into CubeBun Desktop to configure webpage collection tasks and organize your bookmarked webpages into a local knowledge base.
 
-The list follows the order of your bookmark folders and includes bookmarks in subfolders. If you saved the same URL twice, both entries appear in the list. If you have no bookmarks, save a page and reopen the popup.
+Beyond knowledge base search, CubeBun Desktop can help you work with office documents, create PowerPoint presentations, work with Excel spreadsheets, edit videos, write code, and remotely assign tasks to your computer from your phone.
 
-The extension uses the bookmarks permission to read your bookmarks locally in the browser. It does not change, delete, store or upload them. No account or desktop application is required.
+The extension only reads and processes bookmarks locally in your browser. It does not edit, delete, upload, or automatically sync bookmarks. No sign-in is required.
 
-To organize a reading list, paste the links you choose into CubeBun Desktop and ask the AI to group them by topic in a table. The extension never syncs bookmarks automatically. Select “Learn more” at the bottom of the popup to explore CubeBun Desktop.
+CubeBun Desktop is available for Windows and macOS on Apple silicon.
+https://cubebun.com/en
 
 ### Certification information
 
@@ -97,7 +87,7 @@ Remote code: No remote code is used. All executable code is included in the subm
 
 Data usage: The extension accesses bookmark data locally but does not collect, store, upload, sell, or share it with third parties.
 
-Certification notes: This update changes the extension name, store artwork, and desktop project links. The extension still reads and copies bookmark URLs locally with the same bookmarks permission. No account is required.
+Certification notes: This update changes the extension name, store artwork, and desktop website links. The extension still reads and copies bookmark URLs locally with the same bookmarks permission. No account is required.
 
 Test steps:
 
