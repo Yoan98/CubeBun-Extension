@@ -4,7 +4,7 @@
 
 ## 版本与提审
 
-安装包版本以 `package.json` 为准。Chrome 和 Edge 分别在各自的开发者后台维护商店详情。安装包、商店详情草稿和线上版本独立核对。保存草稿后，确认无误再提交审核。
+安装包版本以 `package.json` 为准。Chrome 和 Edge 分别在各自的开发者后台维护商店详情。安装包、商店详情草稿和线上版本独立核对。详细说明只描述扩展自身的功能和操作，不混入桌面应用推广。保存草稿后，重新加载并逐个核对中英文描述，再提交审核。
 
 ## 商店文案（简体中文）
 
@@ -18,22 +18,18 @@ CubeBun · 收藏夹助手
 
 ### 详细说明
 
-想把收藏夹里的链接整理成一份清单？打开CubeBun，点「复制全部网址」，再粘贴到笔记、表格或文档里。每行一个网址，顺序和收藏夹里一样。
+CubeBun 收藏夹助手可以把浏览器收藏夹里的全部网址复制到剪贴板，每行一个网址。粘贴到笔记里就能得到一份链接清单，粘贴到表格的一列里就能逐行整理。
 
-复制前，你可以在插件里查看网址总数、网页标题、所在文件夹和完整链接。多层文件夹中的网址也会一起复制。
+如何复制网址
 
-插件只读取收藏夹，不会新建、修改或删除书签。收藏夹数据在浏览器本地处理，不会自动上传或同步给桌面端。使用插件无需登录。
+1. 点击浏览器工具栏中的 CubeBun 扩展图标。
+2. 在弹窗里查看网址总数，滚动列表查看每条书签的网页标题、文件夹路径和网址。
+3. 点击「复制全部网址」，按钮会显示已复制的网址数量。
+4. 在文本编辑器或表格中粘贴。复制的内容只有网址，网页标题和文件夹名称仅在弹窗里显示。
 
-认识CubeBun桌面端
+列表按收藏夹原有顺序排列，包含子文件夹里的书签。同一网址如果收藏了两次，清单中也会保留两条。收藏夹为空时，可以先收藏一个网页，再重新打开弹窗。
 
-📄 办公、🎬 剪辑、💻 写代码，处理电脑大小事的 AI 助手。
-
-让CubeBun帮你整理资料、编辑文档、制作 PPT、处理 Excel、剪辑视频、编写代码，还可以通过手机远程安排电脑上的任务。
-
-在 GitHub 了解 CubeBun 桌面端和已发布的版本。
-
-桌面端支持 Windows 和 macOS（Apple 芯片）。
-https://github.com/Yoan98/CubeBun
+扩展使用书签权限在浏览器本地读取收藏夹，不会修改、删除、另存或上传书签。无需登录，也无需安装桌面应用。
 
 ### 审核资料
 
@@ -66,22 +62,18 @@ Copy all bookmark URLs in one click, in order and one per line. Bookmarks are pr
 
 ### Detailed description
 
-Turn your bookmarks into a list of links. Open CubeBun, click “Copy all URLs,” then paste into a note, spreadsheet, or document. You get one URL per line, in the same order as your bookmarks.
+CubeBun Bookmark Helper copies all your browser bookmark URLs to the clipboard as a plain text list. Each URL appears on a separate line, so you can paste the list into a note or a spreadsheet column.
 
-Before copying, check the total number of URLs, page titles, folder paths, and links. Bookmarks in nested folders are included.
+How to copy your bookmarks
 
-The extension only reads bookmarks. It never creates, edits, or deletes them. It processes bookmarks locally in your browser and does not upload them or sync them with the desktop app. No sign-in is required.
+1. Click the CubeBun extension icon in the browser toolbar.
+2. Review the bookmark count and scroll through the list. Each entry shows the page title, folder path and URL.
+3. Click “Copy all URLs”. The button shows how many URLs were copied.
+4. Paste into a text editor or spreadsheet. Only the URLs are copied. Page titles and folder names stay in the popup.
 
-Meet CubeBun, your AI assistant
+The list follows the order of your bookmark folders and includes bookmarks in subfolders. If you saved the same URL twice, both entries appear in the list. If you have no bookmarks, save a page and reopen the popup.
 
-📄 Office work, 🎬 video editing, 💻 coding, and everyday tasks on your computer.
-
-CubeBun can organize your files, edit documents, create PowerPoint presentations, work with Excel spreadsheets, edit videos, and write code. You can also use your phone to give CubeBun tasks to run on your computer.
-
-Explore CubeBun Desktop and available releases on GitHub.
-
-Available for Windows and macOS on Apple silicon.
-https://github.com/Yoan98/CubeBun/blob/main/README.en.md
+The extension uses the bookmarks permission to read your bookmarks locally in the browser. It does not change, delete, store or upload them. No account or desktop application is required.
 
 ### Certification information
 
